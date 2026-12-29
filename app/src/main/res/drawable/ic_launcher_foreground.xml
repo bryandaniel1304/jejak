@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Winding journey line -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F7F2E8"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M34,72 C34,58 48,58 50,50 C52,42 40,40 42,32 C44,26 54,26 60,30" />
+    <!-- Start dot -->
+    <path
+        android:fillColor="#F7F2E8"
+        android:pathData="M34,72 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+    <!-- Destination pin -->
+    <path
+        android:fillColor="#FF7A5C"
+        android:strokeColor="#F7F2E8"
+        android:strokeWidth="3"
+        android:pathData="M62,26 C70,18 82,24 82,34 C82,44 72,52 72,52 C72,52 62,44 62,34 C62,24 70,22 62,26 Z" />
+</vector>

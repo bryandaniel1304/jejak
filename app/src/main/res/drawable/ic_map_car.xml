@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="44dp"
+    android:height="44dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#331D4ED8"
+        android:strokeWidth="1.5"
+        android:pathData="M24,3 A21,21 0 1,1 23.99,3 Z" />
+    <!-- mirrors -->
+    <path
+        android:fillColor="#1D4ED8"
+        android:pathData="M12.5,21.5 L15,21.5 L15,24 L13.5,24 C12.7,24 12.5,23.5 12.5,22.7 Z M35.5,21.5 L33,21.5 L33,24 L34.5,24 C35.3,24 35.5,23.5 35.5,22.7 Z" />
+    <!-- body -->
+    <path
+        android:fillColor="#1D4ED8"
+        android:pathData="M21,8.5 L27,8.5 C30.5,8.5 33,11 33,14.5 L33,36 C33,38 31.5,39.5 29.5,39.5 L18.5,39.5 C16.5,39.5 15,38 15,36 L15,14.5 C15,11 17.5,8.5 21,8.5 Z" />
+    <!-- windshield & rear window -->
+    <path
+        android:fillColor="#CFE0FF"
+        android:pathData="M19.5,13.5 L28.5,13.5 C29.3,13.5 30,14.2 30,15 L30,18.5 C30,19.3 29.3,20 28.5,20 L19.5,20 C18.7,20 18,19.3 18,18.5 L18,15 C18,14.2 18.7,13.5 19.5,13.5 Z" />
+    <path
+        android:fillColor="#CFE0FF"
+        android:pathData="M19.5,29.5 L28.5,29.5 C29.3,29.5 30,30.2 30,31 L30,33.5 C30,34.3 29.3,35 28.5,35 L19.5,35 C18.7,35 18,34.3 18,33.5 L18,31 C18,30.2 18.7,29.5 19.5,29.5 Z" />
+</vector>
